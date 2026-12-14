@@ -1,4 +1,5 @@
-![ahrumnoh](https://github.com/ahrumnoh/ahrumnoh/blob/main/ahrum%20Noh.png)
+![Uploading Golden target over a holographic mountain cutaway.png…]()
+
 
 
 ### Hi there, I'm Ahrum (Rose) Noh 👋
