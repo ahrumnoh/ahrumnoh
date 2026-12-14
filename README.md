@@ -28,8 +28,8 @@ commercially viable solutions and building reliable, evidence-driven AI systems.
 ### 💼 Professional Journey
 
 - 🌍 **Gaia Exploration Pte. Ltd. | Singapore**  
-  **Partner & VP of Product Strategy & Global Partnerships**  
   **Chief Representative of Central Asia**  
+  **Partner & VP of Product Strategy & Global Partnerships**  
   July 2025 – Present
 
   AI-powered mineral exploration, GeoAI, AI product strategy,
