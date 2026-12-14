@@ -1,4 +1,4 @@
-![Uploading Golden target over a holographic mountain cutaway.png…]()
+<img src="./Golden%20target%20over%20a%20holographic%20mountain%20cutaway.png" width="100%" alt="AI, Engineering & Strategy">
 
 
 
